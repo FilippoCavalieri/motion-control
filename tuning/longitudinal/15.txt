@@ -1,0 +1,28 @@
+Kp: 1.0, Ki: 0.0, Kd: 0.0
+Settling Time: None
+Asyntotic Error: 0.22073739983174256
+-------------------------
+Kp: 2.0, Ki: 0.0, Kd: 0.0
+Settling Time: 182
+Asyntotic Error: 0.1109150420840681
+-------------------------
+Kp: 3.0, Ki: 0.0, Kd: 0.0
+Settling Time: 169
+Asyntotic Error: 0.07406672872625109
+-------------------------
+Kp: 5.0, Ki: 0.0, Kd: 0.0
+Settling Time: 163
+Asyntotic Error: 0.0444995636736536
+-------------------------
+Kp: 10.0, Ki: 0.0, Kd: 0.0
+Settling Time: 162
+Asyntotic Error: 0.022272195373258086
+-------------------------
+Kp: 20.0, Ki: 0.0, Kd: 0.0
+Settling Time: 162
+Asyntotic Error: 0.011141715792685858
+-------------------------
+Kp: 30.0, Ki: 0.0, Kd: 0.0
+Settling Time: 162
+Asyntotic Error: 0.007429060455006464
+-------------------------
